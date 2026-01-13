@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { StudentFormComponent } from './student-form/student-form.component';
+import { StudentListComponent } from './student-list/student-list.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [StudentFormComponent, StudentListComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
